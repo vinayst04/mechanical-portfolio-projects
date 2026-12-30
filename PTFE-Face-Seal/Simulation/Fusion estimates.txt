@@ -1,0 +1,24 @@
+PT01   |   Fusion archive readback
+
+Each numeric row ends with the following seven fields
+Feed distance (cm), rapid distance (cm), feed time (s), rapid time (s), tool change time (s), tool change count, total (s).
+Tool changes are included at setup level. The two setups are alternatives.
+
+PT01 A - Tube turning
+10 Face stock 2.2186 4.9357 18.4882 0.0987 0.0 0 18.5869
+20 OD rough 5.1857 8.2234 34.5712 0.1645 0.0 0 34.7357
+30 OD finish 1.9382 4.8601 25.8427 0.0972 0.0 0 25.9399
+40 Bore rough 5.8955 8.1469 27.7435 0.1629 0.0 0 27.9065
+50 Bore finish 1.9415 4.8834 18.2733 0.0977 0.0 0 18.371
+60 Recess 4.2118 7.0539 76.5778 0.1411 0.0 0 76.7189
+70 Separate 4.52 0.0 89.6529 0.0 0.0 0 89.6529
+PT01 A - Tube turning 25.9113 38.1035 291.1496 0.7621 30.0 2 321.9117
+PT01 B - Shorter radial approach
+10 Face stock (2) 2.2186 4.9357 18.4882 0.0987 0.0 0 18.5869
+20 OD rough (2) 5.1857 8.2234 34.5712 0.1645 0.0 0 34.7357
+30 OD finish (2) 1.9382 4.8601 25.8427 0.0972 0.0 0 25.9399
+40 Bore rough (2) 5.8955 8.1469 27.7435 0.1629 0.0 0 27.9065
+50 Bore finish (2) 1.9415 4.8834 18.2733 0.0977 0.0 0 18.371
+60 Recess (2) 4.2118 5.6539 76.5778 0.1131 0.0 0 76.6909
+70 Separate (2) 3.12 0.0 61.8843 0.0 0.0 0 61.8843
+PT01 B - Shorter radial approach 24.5113 36.7035 263.381 0.7341 30.0 2 294.1151

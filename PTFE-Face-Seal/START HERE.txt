@@ -1,0 +1,14 @@
+PT01   /   PTFE face ring   /   Revision A
+
+Open Turning study.pdf for the process, trial assumptions, verification results and setup comparison.
+Open PT01.f3d in Fusion, then select Manufacture. Select only ONE setup and choose Simulate.
+A is the baseline and B uses reduced radial clearance for T03. These are alternatives.
+The sketch section is fixed geometry. Edit its constraints before dimensional changes.
+Recheck all paths after any geometry or tooling change.
+
+PT01.SLDPRT is the SOLIDWORKS 2027 Student imported solid. PT01.step is the exchange solid.
+PT01 drawing.pdf is the A3 drawing. Drawings contains the sheet DXF and full size section DXF.
+Process and inspection.xlsx contains process, tool, time comparison and inspection sheets.
+Simulation contains actual Fusion viewport captures and an export of time estimates.
+
+No pressure rating, physical inspection, CNC machine run or leakage test is claimed.
